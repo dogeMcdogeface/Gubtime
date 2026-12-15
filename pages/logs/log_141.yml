@@ -1,0 +1,27 @@
+- entry:
+  - timst: 2026-12-15T17:14:03.401133874Z
+  - alias: Main Website
+    desc: Best website.
+    code: 200
+    time: .494133563
+  - alias: Speedtest.
+    desc: Speedtest measures.
+    code: 500
+    time: .494250624
+  - alias: Dashboard
+    desc: Dashboard.
+    code: 200
+    time: 9.836013090
+  - alias: Code server
+    desc: Code server.
+    code: 502
+    time: .528851200
+  - alias: Remote Server
+    desc: Remote server.
+    code: 401
+    time: .983229908
+  - alias: Google300
+    desc: Probably always up.
+    code: 200
+    time: .109943439
+
