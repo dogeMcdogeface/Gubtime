@@ -403,3 +403,30 @@
     code: 200
     time: .090693499
 
+- entry:
+  - timst: 2026-12-20T02:33:18.109183492Z
+  - alias: Main Website
+    desc: Best website.
+    code: 200
+    time: .576603111
+  - alias: Speedtest.
+    desc: Speedtest measures.
+    code: 500
+    time: .904441818
+  - alias: Dashboard
+    desc: Dashboard.
+    code: 200
+    time: 9.364991063
+  - alias: Code server
+    desc: Code server.
+    code: 502
+    time: .628795601
+  - alias: Remote Server
+    desc: Remote server.
+    code: 401
+    time: .570647666
+  - alias: Google300
+    desc: Probably always up.
+    code: 200
+    time: .096115169
+
