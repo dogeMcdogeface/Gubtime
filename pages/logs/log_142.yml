@@ -79,3 +79,30 @@
     code: 200
     time: .100413474
 
+- entry:
+  - timst: 2026-12-23T03:47:22.807982873Z
+  - alias: Main Website
+    desc: Best website.
+    code: 200
+    time: .422717839
+  - alias: Speedtest.
+    desc: Speedtest measures.
+    code: 500
+    time: .427967158
+  - alias: Dashboard
+    desc: Dashboard.
+    code: 200
+    time: 9.422748197
+  - alias: Code server
+    desc: Code server.
+    code: 502
+    time: .425504111
+  - alias: Remote Server
+    desc: Remote server.
+    code: 401
+    time: .442066605
+  - alias: Google300
+    desc: Probably always up.
+    code: 200
+    time: .081150124
+
