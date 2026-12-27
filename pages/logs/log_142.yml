@@ -538,3 +538,30 @@
     code: 200
     time: .090953897
 
+- entry:
+  - timst: 2026-12-27T10:45:43.589410598Z
+  - alias: Main Website
+    desc: Best website.
+    code: 200
+    time: .571205384
+  - alias: Speedtest.
+    desc: Speedtest measures.
+    code: 500
+    time: .589626413
+  - alias: Dashboard
+    desc: Dashboard.
+    code: 200
+    time: 9.182370902
+  - alias: Code server
+    desc: Code server.
+    code: 502
+    time: .576379109
+  - alias: Remote Server
+    desc: Remote server.
+    code: 401
+    time: .584162654
+  - alias: Google300
+    desc: Probably always up.
+    code: 200
+    time: .099813533
+
